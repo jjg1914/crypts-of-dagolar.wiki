@@ -21,16 +21,12 @@
 
 ## Stats
 
-* Attack
-* Defense
-* Agility
-
-* Intelligence
-* Spirit
-* 
-
-* Speed
-* Charisma
+* Attack - Physical Damage Added
+* Defense - Physical Damage Reduced
+* Intelligence - Mental Damage Added
+* Spirit - Mental Damage Reduced
+* Agility - Increase accuracy/dodge %
+* Charisma - Dialogue bonuses
 
 ## Equipment Slots
 
@@ -39,7 +35,5 @@
 * Body
 * Head
 * Feet
-* Accessory
-
-
-
+* Accessory 1
+* Accessory 2
