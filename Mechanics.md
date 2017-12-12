@@ -4,20 +4,20 @@
 * Mental
 * Special
 
-## Classes
+## ~~Classes~~
 
-* Warrior - Physical
-  * Barbarian - Physical/Physical
-  * Paladin - Physical/Mental
-  * Monk - Physical/Special
-* Mage - Mental
-  * Warlock - Physical/Mental
-  * Wizard - Mental/Mental
-  * Mesmer - Mental/Special
-* Rogue - Special
-  * Ninja - Special/Physical
-  * Arcanist - Mental/Special
-  * Bard - Special/Special
+* ~~Warrior - Physical~~
+  * ~~Barbarian - Physical/Physical~~
+  * ~~Paladin - Physical/Mental~~
+  * ~~Monk - Physical/Special~~
+* ~~Mage - Mental~~
+  * ~~Warlock - Physical/Mental~~
+  * ~~Wizard - Mental/Mental~~
+  * ~~Mesmer - Mental/Special~~
+* ~~Rogue - Special~~
+  * ~~Ninja - Special/Physical~~
+  * ~~Arcanist - Mental/Special~~
+  * ~~Bard - Special/Special~~
 
 ## Stats
 
