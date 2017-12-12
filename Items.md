@@ -1,8 +1,11 @@
 ## Categories
 
 * Equip-able
+  * Examples: Weapons and Armor
 * Non-Equip-able
+  * Examples: Potions, crafting suplies, etc.
 * Key
+  * Examples: Keys
 
 ## Equipable
 
